@@ -11,13 +11,15 @@
 
 <p align="center"><a href="https://unrandomdeconfi.github.io/rumbo-estudio/"><picture><source media="(max-width: 600px)" srcset="img/boton-web-movil.svg"><img src="img/boton-web.svg" width="846" alt="Conoce Rumbo Estudio: las islas, los viajes, cómo instalarla y mucho más. Abrir la web."></picture></a></p>
 
-<p align="center"><b>Cada rato de estudio es un viaje.</b><br>Versión de prueba · Windows 11 · gratis · en español</p>
+<p align="center"><a href="https://github.com/UnRandomDeConfi/rumbo-estudio/releases/latest"><picture><source media="(max-width: 600px)" srcset="img/boton-descargar-movil.svg"><img src="img/boton-descargar.svg" width="846" alt="Descargar Rumbo Estudio 0.9.0, gratis, para Windows 11."></picture></a></p>
+
+<p align="center"><b>Cada rato de estudio es un viaje.</b><br>Versión 0.9.0, de prueba · Windows 11 · gratis · en español</p>
 
 <h2><img src="img/letrero-instalar.svg" width="223" alt="Cómo instalarla"></h2>
 
-La descarga aún no está lista. Cuando lo esté, estará en esta página.
+**[Descargar Rumbo Estudio 0.9.0](https://github.com/UnRandomDeConfi/rumbo-estudio/releases/latest)** para Windows 11. El instalador ocupa unos 130 MB.
 
-1. Baja el archivo `-setup.exe`.
+1. Entra en [la descarga](https://github.com/UnRandomDeConfi/rumbo-estudio/releases/latest) y, en la lista «Assets», baja el archivo que acaba en `-setup.exe`. Los que ponen «Source code» no te hacen falta.
 2. Windows avisará, porque la app no está firmada. **Si la has bajado de esta página,** pulsa **«Más información»** y luego **«Ejecutar de todas formas»**.
 3. Abre Rumbo Estudio y empieza tu primer viaje.
 
