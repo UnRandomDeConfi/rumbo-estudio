@@ -23,6 +23,8 @@
 2. Windows avisará, porque la app no está firmada. **Si la has bajado de esta página,** pulsa **«Más información»** y luego **«Ejecutar de todas formas»**.
 3. Abre Rumbo Estudio y empieza tu primer viaje.
 
+**Analizado con VirusTotal:** ninguno de los 66 antivirus detectó nada en la versión 0.9.0 (27/12/2026). [Ver el análisis](https://www.virustotal.com/gui/file/5ac6e75676ec24e0f33b7cf3d23c07022797223803468ceb54f1a0686204c920).
+
 Si el instalador no viene de esta página, no lo abras.
 
 <details>
