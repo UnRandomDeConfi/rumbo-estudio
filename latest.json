@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
-  "notes": "- **Diez islas nuevas** en 3D, una por app, con sus vecinos.\n- **El café de Nela:** Tareas es ahora una terraza sobre el muelle.\n- **Aerolíneas Mapache, Trenes Tejón y Naviera Nutria,** con billetes nuevos.\n- **Tu isla crece contigo,** en seis etapas.\n\n**Actualiza la app en todos tus equipos:** las copias de la 0.9 no se abren en versiones anteriores.",
-  "pub_date": "2026-12-27T01:33:55.619Z",
-  "url": "https://github.com/UnRandomDeConfi/rumbo-estudio/releases/tag/v0.9.0",
+  "version": "0.9.1",
+  "notes": "- **Tu isla, como nueva:** terreno y piezas en 3D. Lo que tenías sigue en su sitio.\n- **Capi, tras el mostrador:** ahora está en 3D en la Tienda.\n- **Te avisa si algo no se guarda,** lo sigue intentando y lo recupera.\n- Un cambio que se quedó sin guardar ya no puede borrar lo que llega de otro equipo o de una importación.\n\n**Si usas la app en varios equipos, actualízalos todos.**",
+  "pub_date": "2026-12-31T11:35:02.758Z",
+  "url": "https://github.com/UnRandomDeConfi/rumbo-estudio/releases/tag/v0.9.1",
   "platforms": {
     "windows-x86_64": {
       "signature": "",
-      "url": "https://github.com/UnRandomDeConfi/rumbo-estudio/releases/download/v0.9.0/Rumbo.Estudio_0.9.0_x64-setup.exe"
+      "url": "https://github.com/UnRandomDeConfi/rumbo-estudio/releases/download/v0.9.1/Rumbo.Estudio_0.9.1_x64-setup.exe"
     }
   }
 }
